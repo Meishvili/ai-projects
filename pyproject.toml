@@ -1,0 +1,27 @@
+[project]
+name = "ai-projects"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Aleksandre Meishvili", email = "alexandre.meishvili@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=1.7.1",
+    "langchain-core>=1.9.8",
+    "langchain-ollama>=1.2.0",
+    "langchain-openai>=1.8.11",
+    "numpy<2.5",
+    "pillow>=13.0.0",
+    "python-dotenv>=1.2.5",
+    "streamlit>=1.69.0",
+    "tensorflow>=2.22.1",
+]
+
+[project.scripts]
+ai-projects = "ai_projects:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
